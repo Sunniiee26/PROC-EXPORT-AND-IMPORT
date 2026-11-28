@@ -1,0 +1,9 @@
+                                                   The Jenner System             08:52 Saturday, November 28, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                                               Variables in Creation Order
+
+  Make Model Type Origin DriveTrain MSRP Invoice EngineSize Cylinders Horsepower MPG_City MPG_Highway Weight Wheelbase
+  Length
+

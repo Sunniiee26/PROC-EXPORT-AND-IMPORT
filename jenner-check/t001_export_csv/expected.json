@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-11-28",
+  "_captured_run_id": "r_cd2d1dfa395f4ac8bd3d97ae34ce438d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC EXPORT data=SASHELP.CARS outfile=./cars.csv",
+    "NOTE: PROC EXPORT data=SASHELP.FISH outfile=./fish.csv"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

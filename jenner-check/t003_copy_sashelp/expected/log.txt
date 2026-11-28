@@ -1,0 +1,92 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data class;
+5          set sashelp.class;
+6          run;
+NOTE: DATA WORK.CLASS
+
+
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: The data set WORK.CLASS has 19 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+7
+8          proc copy in=sashelp out=work memtype=data;
+9          run;
+NOTE: PROC COPY in=sashelp out=work
+
+NOTE: Copying SASHELP.AIR to WORK.AIR (memtype=DATA).
+NOTE: There were 100 observations read from the data set SASHELP.AIR.
+NOTE: The data set WORK.AIR has 100 observations and 2 variables.
+NOTE: Copying SASHELP.BASEBALL to WORK.BASEBALL (memtype=DATA).
+NOTE: There were 68 observations read from the data set SASHELP.BASEBALL.
+NOTE: The data set WORK.BASEBALL has 68 observations and 24 variables.
+NOTE: Copying SASHELP.BASKETS to WORK.BASKETS (memtype=DATA).
+NOTE: There were 100 observations read from the data set SASHELP.BASKETS.
+NOTE: The data set WORK.BASKETS has 100 observations and 7 variables.
+NOTE: Copying SASHELP.BIRTHWGT to WORK.BIRTHWGT (memtype=DATA).
+NOTE: There were 97 observations read from the data set SASHELP.BIRTHWGT.
+NOTE: The data set WORK.BIRTHWGT has 97 observations and 8 variables.
+NOTE: Copying SASHELP.BMT to WORK.BMT (memtype=DATA).
+NOTE: There were 100 observations read from the data set SASHELP.BMT.
+NOTE: The data set WORK.BMT has 100 observations and 3 variables.
+NOTE: Copying SASHELP.BUY to WORK.BUY (memtype=DATA).
+NOTE: There were 11 observations read from the data set SASHELP.BUY.
+NOTE: The data set WORK.BUY has 11 observations and 2 variables.
+NOTE: Copying SASHELP.CARS to WORK.CARS (memtype=DATA).
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.CARS has 100 observations and 15 variables.
+NOTE: Copying SASHELP.CHURN to WORK.CHURN (memtype=DATA).
+NOTE: There were 100 observations read from the data set SASHELP.CHURN.
+NOTE: The data set WORK.CHURN has 100 observations and 19 variables.
+NOTE: Copying SASHELP.CITIMON to WORK.CITIMON (memtype=DATA).
+NOTE: There were 100 observations read from the data set SASHELP.CITIMON.
+NOTE: The data set WORK.CITIMON has 100 observations and 19 variables.
+NOTE: Copying SASHELP.CITIQTR to WORK.CITIQTR (memtype=DATA).
+NOTE: There were 49 observations read from the data set SASHELP.CITIQTR.
+NOTE: The data set WORK.CITIQTR has 49 observations and 3 variables.
+NOTE: Copying SASHELP.CLASS to WORK.CLASS (memtype=DATA).
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: The data set WORK.CLASS has 19 observations and 5 variables.
+NOTE: Copying SASHELP.ENSO to WORK.ENSO (memtype=DATA).
+NOTE: There were 100 observations read from the data set SASHELP.ENSO.
+NOTE: The data set WORK.ENSO has 100 observations and 3 variables.
+NOTE: Copying SASHELP.FISH to WORK.FISH (memtype=DATA).
+NOTE: There were 100 observations read from the data set SASHELP.FISH.
+NOTE: The data set WORK.FISH has 100 observations and 7 variables.
+NOTE: Copying SASHELP.GCDIRECT to WORK.GCDIRECT (memtype=DATA).
+NOTE: There were 16 observations read from the data set SASHELP.GCDIRECT.
+NOTE: The data set WORK.GCDIRECT has 16 observations and 2 variables.
+NOTE: Copying SASHELP.GCSTATE to WORK.GCSTATE (memtype=DATA).
+NOTE: There were 76 observations read from the data set SASHELP.GCSTATE.
+NOTE: The data set WORK.GCSTATE has 76 observations and 8 variables.
+NOTE: Copying SASHELP.GCTYPE to WORK.GCTYPE (memtype=DATA).
+NOTE: There were 100 observations read from the data set SASHELP.GCTYPE.
+NOTE: The data set WORK.GCTYPE has 100 observations and 3 variables.
+NOTE: Copying SASHELP.HEART to WORK.HEART (memtype=DATA).
+NOTE: There were 50 observations read from the data set SASHELP.HEART.
+NOTE: The data set WORK.HEART has 50 observations and 17 variables.
+NOTE: Copying SASHELP.IRIS to WORK.IRIS (memtype=DATA).
+NOTE: There were 100 observations read from the data set SASHELP.IRIS.
+NOTE: The data set WORK.IRIS has 100 observations and 5 variables.
+NOTE: Copying SASHELP.MILEAGES to WORK.MILEAGES (memtype=DATA).
+NOTE: There were 10 observations read from the data set SASHELP.MILEAGES.
+NOTE: The data set WORK.MILEAGES has 10 observations and 11 variables.
+NOTE: Copying SASHELP.PRDSALE to WORK.PRDSALE (memtype=DATA).
+NOTE: There were 100 observations read from the data set SASHELP.PRDSALE.
+NOTE: The data set WORK.PRDSALE has 100 observations and 8 variables.
+NOTE: Copying SASHELP.STOCKS to WORK.STOCKS (memtype=DATA).
+NOTE: There were 100 observations read from the data set SASHELP.STOCKS.
+NOTE: The data set WORK.STOCKS has 100 observations and 8 variables.
+NOTE: Copying SASHELP.STORES to WORK.STORES (memtype=DATA).
+NOTE: There were 72 observations read from the data set SASHELP.STORES.
+NOTE: The data set WORK.STORES has 72 observations and 8 variables.
+NOTE: Copying SASHELP.TITANIC to WORK.TITANIC (memtype=DATA).
+NOTE: There were 100 observations read from the data set SASHELP.TITANIC.
+NOTE: The data set WORK.TITANIC has 100 observations and 4 variables.
+NOTE: Copying SASHELP.WORKERS to WORK.WORKERS (memtype=DATA).
+NOTE: There were 36 observations read from the data set SASHELP.WORKERS.
+NOTE: The data set WORK.WORKERS has 36 observations and 3 variables.

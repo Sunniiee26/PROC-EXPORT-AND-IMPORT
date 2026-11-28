@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_export_csv",
+  "source_file": "PROC EXPORT AND IMPORT.sas",
+  "source_blob_sha": "afb9a46e7ad2dc93d9d38004e7681fbacf61f25e",
+  "source_commit": "b1c532c7325deea590b3f9cefd21f8738ed4eb99",
+  "notes": "CSV export section from the upstream script; Windows Desktop paths rewritten to relative paths, sashelp data unchanged."
+}
